@@ -1,0 +1,323 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		520774E42FD03B5F007F1E5E /* libsfml-network.3.1.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 520774CA2FCFF577007F1E5E /* libsfml-network.3.1.0.dylib */; };
+		520774E52FD03B5F007F1E5E /* libsfml-system.3.1.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 520774CB2FCFF577007F1E5E /* libsfml-system.3.1.0.dylib */; };
+		520774E62FD03B5F007F1E5E /* libsfml-window.3.1.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 520774D32FCFF81B007F1E5E /* libsfml-window.3.1.0.dylib */; };
+		520774E72FD03B5F007F1E5E /* libsfml-graphics.3.1.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 520774C92FCFF577007F1E5E /* libsfml-graphics.3.1.0.dylib */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		520774BC2FCFF339007F1E5E /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = /usr/share/man/man1/;
+			dstSubfolderSpec = 0;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 1;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		520774BE2FCFF339007F1E5E /* SFML Tutorial 1 */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "SFML Tutorial 1"; sourceTree = BUILT_PRODUCTS_DIR; };
+		520774C92FCFF577007F1E5E /* libsfml-graphics.3.1.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libsfml-graphics.3.1.0.dylib"; path = "../../../Downloads/SFML-3.1.0/lib/libsfml-graphics.3.1.0.dylib"; sourceTree = "<group>"; };
+		520774CA2FCFF577007F1E5E /* libsfml-network.3.1.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libsfml-network.3.1.0.dylib"; path = "../../../Downloads/SFML-3.1.0/lib/libsfml-network.3.1.0.dylib"; sourceTree = "<group>"; };
+		520774CB2FCFF577007F1E5E /* libsfml-system.3.1.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libsfml-system.3.1.0.dylib"; path = "../../../Downloads/SFML-3.1.0/lib/libsfml-system.3.1.0.dylib"; sourceTree = "<group>"; };
+		520774D32FCFF81B007F1E5E /* libsfml-window.3.1.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libsfml-window.3.1.0.dylib"; path = "../../../Downloads/SFML-3.1.0/lib/libsfml-window.3.1.0.dylib"; sourceTree = "<group>"; };
+		520774D72FD036F3007F1E5E /* libsfml-window.2.6.1.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libsfml-window.2.6.1.dylib"; path = "../../../Downloads/SFML-2.6.1-macOS-clang-arm64/lib/libsfml-window.2.6.1.dylib"; sourceTree = "<group>"; };
+		520774D82FD036F3007F1E5E /* libsfml-graphics.2.6.1.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libsfml-graphics.2.6.1.dylib"; path = "../../../Downloads/SFML-2.6.1-macOS-clang-arm64/lib/libsfml-graphics.2.6.1.dylib"; sourceTree = "<group>"; };
+		520774D92FD036F3007F1E5E /* libsfml-system.2.6.1.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libsfml-system.2.6.1.dylib"; path = "../../../Downloads/SFML-2.6.1-macOS-clang-arm64/lib/libsfml-system.2.6.1.dylib"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		520774C02FCFF339007F1E5E /* SFML Tutorial */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "SFML Tutorial";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		520774BB2FCFF339007F1E5E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				520774E42FD03B5F007F1E5E /* libsfml-network.3.1.0.dylib in Frameworks */,
+				520774E52FD03B5F007F1E5E /* libsfml-system.3.1.0.dylib in Frameworks */,
+				520774E62FD03B5F007F1E5E /* libsfml-window.3.1.0.dylib in Frameworks */,
+				520774E72FD03B5F007F1E5E /* libsfml-graphics.3.1.0.dylib in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		520774B52FCFF339007F1E5E = {
+			isa = PBXGroup;
+			children = (
+				520774C02FCFF339007F1E5E /* SFML Tutorial */,
+				520774C82FCFF576007F1E5E /* Frameworks */,
+				520774BF2FCFF339007F1E5E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		520774BF2FCFF339007F1E5E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				520774BE2FCFF339007F1E5E /* SFML Tutorial 1 */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		520774C82FCFF576007F1E5E /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				520774D82FD036F3007F1E5E /* libsfml-graphics.2.6.1.dylib */,
+				520774D92FD036F3007F1E5E /* libsfml-system.2.6.1.dylib */,
+				520774D72FD036F3007F1E5E /* libsfml-window.2.6.1.dylib */,
+				520774D32FCFF81B007F1E5E /* libsfml-window.3.1.0.dylib */,
+				520774C92FCFF577007F1E5E /* libsfml-graphics.3.1.0.dylib */,
+				520774CA2FCFF577007F1E5E /* libsfml-network.3.1.0.dylib */,
+				520774CB2FCFF577007F1E5E /* libsfml-system.3.1.0.dylib */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		520774BD2FCFF339007F1E5E /* SFML Tutorial */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 520774C52FCFF339007F1E5E /* Build configuration list for PBXNativeTarget "SFML Tutorial" */;
+			buildPhases = (
+				520774BA2FCFF339007F1E5E /* Sources */,
+				520774BC2FCFF339007F1E5E /* CopyFiles */,
+				520774BB2FCFF339007F1E5E /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				520774C02FCFF339007F1E5E /* SFML Tutorial */,
+			);
+			name = "SFML Tutorial";
+			packageProductDependencies = (
+			);
+			productName = "SFML Tutorial";
+			productReference = 520774BE2FCFF339007F1E5E /* SFML Tutorial 1 */;
+			productType = "com.apple.product-type.tool";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		520774B62FCFF339007F1E5E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2650;
+				TargetAttributes = {
+					520774BD2FCFF339007F1E5E = {
+						CreatedOnToolsVersion = 26.5;
+					};
+				};
+			};
+			buildConfigurationList = 520774B92FCFF339007F1E5E /* Build configuration list for PBXProject "SFML Tutorial" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 520774B52FCFF339007F1E5E;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 520774BF2FCFF339007F1E5E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				520774BD2FCFF339007F1E5E /* SFML Tutorial */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		520774BA2FCFF339007F1E5E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		520774C32FCFF339007F1E5E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.5;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		520774C42FCFF339007F1E5E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.5;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		520774C62FCFF339007F1E5E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				HEADER_SEARCH_PATHS = "/Users/anshikathakur/Downloads/SFML-3.1.0/include";
+				LD_RUNPATH_SEARCH_PATHS = "/Users/anshikathakur/Downloads/SFML-3.1.0/lib";
+				LIBRARY_SEARCH_PATHS = "/Users/anshikathakur/Downloads/SFML-3.1.0/lib";
+				PRODUCT_NAME = "SFML Tutorial 1";
+			};
+			name = Debug;
+		};
+		520774C72FCFF339007F1E5E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				HEADER_SEARCH_PATHS = "/Users/anshikathakur/Downloads/SFML-3.1.0/include";
+				LD_RUNPATH_SEARCH_PATHS = "/Users/anshikathakur/Downloads/SFML-3.1.0/lib";
+				LIBRARY_SEARCH_PATHS = "/Users/anshikathakur/Downloads/SFML-3.1.0/lib";
+				PRODUCT_NAME = "SFML Tutorial 1";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		520774B92FCFF339007F1E5E /* Build configuration list for PBXProject "SFML Tutorial" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				520774C32FCFF339007F1E5E /* Debug */,
+				520774C42FCFF339007F1E5E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		520774C52FCFF339007F1E5E /* Build configuration list for PBXNativeTarget "SFML Tutorial" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				520774C62FCFF339007F1E5E /* Debug */,
+				520774C72FCFF339007F1E5E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 520774B62FCFF339007F1E5E /* Project object */;
+}
